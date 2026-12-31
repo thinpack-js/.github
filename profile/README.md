@@ -11,4 +11,4 @@ Ship a Node.js app as a single executable. Your users don't need to install Node
 [Download Thinpack](https://github.com/thinpack-js/thinpack.js/releases/latest) · [Quick start](https://github.com/thinpack-js/thinpack.js#quick-start) · [Report a compatibility issue](https://github.com/thinpack-js/thinpack.js/issues)
 
 - [thinpack.js](https://github.com/thinpack-js/thinpack.js): the packager, runtime, and docs.
-- [deno](https://github.com/thinpack-js/deno) and [v8x](https://github.com/thinpack-js/v8x): upstream forks for maintaining Thinpack's runtime patches.
+
